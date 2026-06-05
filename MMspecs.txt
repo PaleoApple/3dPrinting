@@ -1,0 +1,33 @@
+              OBJECTS
+-----------------------------------------
+
+sphere large: 25.6
+        indents: 10.7 d, 7.3 from surface
+
+sphere small: 16.0
+        indents: 10.7 d, 7.3 from surface
+
+single-bond cylinder: 10.5 d, 39.38 l
+#       dist center sphere to center large cyl : 25.6
+#       dist center sphere to center small cyl : 20.3
+
+
+double bond cylinder: 10.5/14.0 d, 39.38 l
+        dist center sphere to center large cyl : 25.6
+        indent mod: 10.7 min, 14.3 maj, 7.3 from surface
+
+
+             GEOMETRIES
+-----------------------------------------
+
+trig components dists for trigonal geo:
+        Full Angle:  sin=12.8, cos=22.17
+
+trig components dists for tetrahedral geo:
+        Full Angle:  sin=24.13, cos=8.55
+        Half Angle:  sin=20.9, cos=14.77
+
+tetrahedral angles:
+        half of 109.5 deg Angle: 54.75
+        half of 109.5 deg complement: 125.25
+
